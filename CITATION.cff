@@ -1,0 +1,52 @@
+# PLACEHOLDER: complete the TODO fields before the first release.
+cff-version: 1.2.0
+message: "If you use this code or the dataset, please cite the paper (preferred-citation) and the dataset."
+title: "Liquefaction severity compilation: code"   # TODO: final title
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/ideal-aegean/liquefaction-severity-compilation"
+doi: "10.5281/zenodo.XXXXXXX"   # TODO: Zenodo DOI
+authors:   # TODO: full given names
+  - family-names: Papathanassiou
+    given-names: G.
+    affiliation: "School of Geology, Aristotle University of Thessaloniki"
+    orcid: "https://orcid.org/0000-0001-6720-9683"
+  - family-names: Zampoglou
+    given-names: M.
+    affiliation: "Department of Financial and Management Engineering, University of the Aegean"
+    orcid: "https://orcid.org/0000-0001-7296-5942"
+  - family-names: Kokkala
+    given-names: A.
+    affiliation: "School of Geology, Aristotle University of Thessaloniki"
+    orcid: "https://orcid.org/0000-0002-5148-5058"
+  - family-names: Arkoulaki
+    given-names: E.
+    affiliation: "School of Geology, Aristotle University of Thessaloniki"
+    orcid: "https://orcid.org/0009-0008-0360-2687"
+  - family-names: Valkaniotis
+    given-names: S.
+    affiliation: "School of Geology, Aristotle University of Thessaloniki"
+    orcid: "https://orcid.org/0000-0003-0003-2902"
+  - family-names: Taftsoglou
+    given-names: M.
+    affiliation: "Department of Earth and Marine Sciences, University of Ferrara"
+    orcid: "https://orcid.org/0000-0002-2770-6981"
+preferred-citation:   # TODO: the paper, once published
+  type: article
+  title: "A Statistical Framework for CPT-Based Liquefaction Potential Classification and Threshold Definition"
+  journal: "Natural Hazards"
+  year: 2026
+  doi: "TODO"
+  authors:
+    - family-names: Papathanassiou
+      given-names: G.
+    - family-names: Zampoglou
+      given-names: M.
+    - family-names: Kokkala
+      given-names: A.
+    - family-names: Arkoulaki
+      given-names: E.
+    - family-names: Valkaniotis
+      given-names: S.
+    - family-names: Taftsoglou
+      given-names: M.

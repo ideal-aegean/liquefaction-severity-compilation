@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Data files: downloaded from Zenodo, not part of the repository
+data/

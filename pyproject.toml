@@ -1,0 +1,22 @@
+[project]
+name = "liquefaction-severity-compilation"
+version = "1.0.0"
+description = "Code reproducing the tables and figures of the paper on a compiled CPT dataset of liquefaction manifestation and severity from 22 earthquakes"
+readme = "README.md"
+# Tested on Python 3.13. cartopy (Fig. 1) has no wheels for 3.14 yet.
+requires-python = ">=3.13,<3.14"
+# Exact versions: the bootstrap intervals and the fitted models are reproduced
+# to the last digit only with the same numerical stack.
+dependencies = [
+    "cartopy==0.25.0",
+    "matplotlib==3.11.0",
+    "numpy==2.4.6",
+    "pandas==3.0.3",
+    "pillow==12.2.0",
+    "scikit-learn==1.9.0",
+    "scipy==1.17.1",
+    "statsmodels==0.14.6",
+]
+
+[tool.uv]
+package = false
